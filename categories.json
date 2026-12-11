@@ -1,0 +1,44 @@
+[
+  {
+    "id": "1",
+    "name": "한식",
+    "imageUrl": "https://raw.githubusercontent.com/Jinnhaa/mp-final-data/main/images/korean.png",
+    "subcategories": ["국·찌개·탕", "면", "고기", "분식", "기타"]
+  },
+  {
+    "id": "2",
+    "name": "일식",
+    "imageUrl": "https://raw.githubusercontent.com/Jinnhaa/mp-final-data/main/images/japanese.png",
+    "subcategories": ["초밥·회", "면", "돈카츠·덮밥", "기타"]
+  },
+  {
+    "id": "3",
+    "name": "중식",
+    "imageUrl": "https://raw.githubusercontent.com/Jinnhaa/mp-final-data/main/images/chinese.png",
+    "subcategories": ["면·밥", "마라", "중식 요리"]
+  },
+  {
+    "id": "4",
+    "name": "양식",
+    "imageUrl": "https://raw.githubusercontent.com/Jinnhaa/mp-final-data/main/images/western.png",
+    "subcategories": ["파스타", "피자", "육류", "기타"]
+  },
+  {
+    "id": "5",
+    "name": "아시안",
+    "imageUrl": "https://raw.githubusercontent.com/Jinnhaa/mp-final-data/main/images/asian.png",
+    "subcategories": ["동남아 음식", "인도 음식"]
+  },
+  {
+    "id": "6",
+    "name": "디저트",
+    "imageUrl": "https://raw.githubusercontent.com/Jinnhaa/mp-final-data/main/images/dessert.png",
+    "subcategories": ["카페·베이커리", "디저트"]
+  },
+  {
+    "id": "7",
+    "name": "기타",
+    "imageUrl": "https://raw.githubusercontent.com/Jinnhaa/mp-final-data/main/images/other.png",
+    "subcategories": []
+  }
+]
